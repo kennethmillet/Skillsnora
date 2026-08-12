@@ -1,0 +1,284 @@
+/*---------------------------------------------------------------
+  Template Name: Skillsnora | Online Learning Landing Page Template
+  Description: Skillsnora – Modern Online Learning Landing Page Template designed for online courses, educators, coaching platforms, and eLearning startups with a clean and engaging UI.
+  Author: Lucid ThemesLab
+  Author URL: https://www.templatemonster.com/store/lucid_themeslab/
+  Version: 1.0.0
+----------------------------------------------------------------*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Unbounded:wght@200..900&display=swap');
+/* ==================
+  Color Variables
+  ================== */
+
+[data-skillsnora-theme="skillsnora_light"] {
+
+/* bg colors */
+--body-color: #ffffff;
+--primary-color: #4239DB;
+--secondary-color: linear-gradient(90deg,#6a11cb,#4239DB);
+--secondary-2: #06b6d4;
+--alt-color: #f5f7ff;
+--card-color: #ffffff;
+--footer-color:#0f172a;
+--light-color: #f1f4ff;
+--white-color: #ffffff;
+--dark-color: #283954;
+--input-bg: #f4f6ff;
+--input-text: #000000;
+
+--theme-gradient: linear-gradient(90deg,#6a11cb,#4239DB);
+--learning-gradient: linear-gradient(45deg,#6366f1,#06b6d4);
+
+/* text colors */
+--white-text: #ffffff;
+--secondary-text: #475569;
+--secondary-2-text: #06b6d4;
+--prime-text: #4239DB;
+--heading-text: #0f172a;
+--para-text: #64748b;
+
+/* RGB */
+--prime-rgb: 79, 70, 229;
+--second-rgb: 6, 182, 212;
+--dark-rgb: 15, 23, 42;
+
+/* primary button */
+--prime-btn: #4239DB;
+--prime-btn-shade: #3730a3;
+--prime-btn-text: #ffffff;
+
+/* second button */
+--second-btn: #06b6d4;
+--second-btn-shade: #0891b2;
+--second-btn-text: #ffffff;
+
+/* border colors */
+--prime-border: #4239DB;
+--second-border: #e2e8f0;
+--tertiary-border: #cbd5f5;
+--input-border: #e2e8f0;
+
+/* radius */
+--btn-radius: 45px;
+
+/* fonts */
+--PrimaryFont: "Poppins", sans-serif;
+--SecondaryFont: "Inter", sans-serif;
+}
+
+[data-skillsnora-theme="skillsnora_dark"] {
+
+/* bg colors */
+--body-color: #0f172a;
+--primary-color: #6366f1;
+--secondary-color: linear-gradient(135deg,#2b364a,#020617);
+--secondary-2: #06b6d4;
+--alt-color: #172035;
+--card-color: #2b364a;
+--footer-color:#0f172a;
+--light-color: #334155;
+--white-color: #ffffff;
+--dark-color: #020617;
+--input-bg: #172035;
+--input-text: #ffffff;
+
+--theme-gradient: linear-gradient(90deg,#6a11cb,#4239DB);
+--learning-gradient: linear-gradient(45deg,#6366f1,#06b6d4);
+
+/* text colors */
+--white-text: #ffffff;
+--secondary-text: #cbd5f5;
+--secondary-2-text: #06b6d4;
+--prime-text: #5149eb;
+--heading-text: #ffffff;
+--para-text: #cbd5f5;
+
+/* RGB */
+--prime-rgb: 99, 102, 241;
+--second-rgb: 6, 182, 212;
+--dark-rgb: 2, 6, 23;
+
+/* primary button */
+--prime-btn: #4239DB;
+--prime-btn-shade: #4338ca;
+--prime-btn-text: #ffffff;
+
+/* second button */
+--second-btn: #06b6d4;
+--second-btn-shade: #0891b2;
+--second-btn-text: #ffffff;
+
+/* border colors */
+--prime-border: #5149eb;
+--second-border: #334155;
+--tertiary-border: #475569;
+--input-border: #475569;
+
+/* radius */
+--btn-radius: 45px;
+
+/* fonts */
+--PrimaryFont: "Poppins", sans-serif;
+--SecondaryFont: "Inter", sans-serif;
+
+}
+
+
+/* Background Colors */
+
+.fire-gradient{
+    background: var(--fire-gradient);
+}
+
+.dark-color{
+    background-color: var(--dark-color);
+}
+
+.body-color {
+    background-color: var(--body-color);
+}
+
+.primary-color {
+    background-color: var(--primary-color);
+}
+
+.secondary-color {
+    background: var(--secondary-color);
+}
+
+.secondary-2{
+    background-color: var(--secondary-2);
+}
+
+.alt-color {
+    background-color: var(--alt-color);
+}
+
+.card-color {
+    background-color: var(--card-color);
+}
+
+.dark-color {
+    background-color: var(--dark-color);
+}
+
+.input-bg {
+    background-color: var(--input-bg) !important;
+}
+
+.card-bg {
+    background-color: var(--card-bg) !important;
+}
+
+.footer-color {
+    background-color: var(--footer-color) !important;
+}
+
+/* Text Colors */
+
+.prime-text {
+    color: var(--prime-text) !important;
+}
+
+.heading-text {
+    color: var(--heading-text) !important;
+}
+
+.para-text {
+    color: var(--para-text);
+}
+
+.input-text {
+    color: var(--input-text) !important;
+}
+
+.white-text {
+    color: var(--white-text) !important;
+}
+
+/* Border Colors */
+
+.prime-border {
+    border-color: var(--prime-border) !important;
+}
+
+.second-border {
+    border-color: var(--second-border) !important;
+}
+
+.tertiary-border {
+    border-color: var(--tertiary-border) !important;
+}
+
+.input-border {
+    border-color: var(--input-border) !important;
+}
+
+.secondary-2-text{
+color: var(--secondary-2-text);
+}
+
+/* Prime Buttons */
+
+.prime-btn {
+    border: 1px solid var(--prime-btn) !important;
+    background:var(--theme-gradient) !important;
+    color: var(--prime-btn-text) !important;
+    font-size: var(--fs-7) !important;
+    padding: 15px 30px;
+    border-radius: 100px;
+    text-transform: capitalize;
+}
+
+.prime-btn:hover,
+.prime-btn:focus,
+.prime-btn:active {
+    border: 1px solid var(--prime-btn) !important;
+    background:var(--secondary-color) !important;
+    color: var(--prime-btn-text) !important;
+}
+
+.primeoutline-btn {
+    border: 1px solid var(--second-border) !important;
+    color: var(--prime-btn-text) !important;
+    font-size: var(--fs-7) !important;
+    padding: 15px 30px !important;
+    border-radius: 100px;
+    text-transform: capitalize;
+}
+
+.primeoutline-btn:hover,
+.primeoutline-btn:focus,
+.primeoutline-btn:active {
+    border: 1px solid var(--prime-btn) !important;
+    background-color: var(--prime-btn) !important;
+    color: var(--prime-btn-text) !important;
+}
+
+/* Secondary Buttons */
+
+.second-btn {
+    background-color: var(--second-btn) !important;
+    color: var(--second-btn-text) !important;
+    font-size: var(--fs-7) !important;
+    padding: 15px 30px !important;
+    border-radius: 100px;
+    text-transform: capitalize;
+}
+
+.second-btn:hover,
+.second-btn:focus,
+.second-btn:active {
+    background-color: var(--second-btn-shade) !important;
+}
+
+/* Font Family */
+
+.primary-font {
+    font-family: var(--PrimaryFont);
+}
+
+.secondary-font {
+    font-family: var(--SecondaryFont);
+}
